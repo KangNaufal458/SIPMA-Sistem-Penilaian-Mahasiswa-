@@ -1,0 +1,51 @@
+/* style.css */
+
+/*  Mengatur Font dan Background Utama */
+.stApp {
+    background-color: #fdfdfd;
+    font-family: 'Inter', sans-serif;
+}
+
+/* 2.  Card Penilaian  */
+div[style*="border-left: 10px solid"] {
+    transition: transform 0.3s ease;
+}
+
+div[style*="border-left: 10px solid"]:hover {
+    transform: scale(1.02); /* Efek sedikit membesar saat disentuh mouse */
+}
+
+/* 3. Merapikan Tabel Data Mahasiswa */
+[data-testid="stTable"] {
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+/* 4. Tombol (Submit & Download) */
+button[kind="secondaryFormSubmit"], button[kind="primary"] {
+    background-color: #4A90E2 !important;
+    color: white !important;
+    border-radius: 8px !important;
+    border: none !important;
+    padding: 10px 24px !important;
+    font-weight: 600 !important;
+}
+
+button:hover {
+    opacity: 0.9;
+    box-shadow: 0 4px 12px rgba(74, 144, 226, 0.3);
+}
+
+/* 5. Styling  (Tempat Form Input) */
+.streamlit-expanderHeader {
+    background-color: #ffffff !important;
+    border-radius: 10px !important;
+    font-weight: bold !important;
+    border: 1px solid #eee !important;
+}
+
+/* 6. Pesan Error & Success agar lebih melengkung */
+.stAlert {
+    border-radius: 12px !important;
+}
